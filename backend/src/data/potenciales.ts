@@ -1,0 +1,35 @@
+import { PotencialDistribuidor } from '../types';
+
+export let POTENCIALES: PotencialDistribuidor[] = [
+  {
+    id: 'pot-001',
+    nombreEmpresa: 'MediTec Distribuciones',
+    provincia: 'Buenos Aires',
+    ciudad: 'La Plata',
+    contactoNombre: 'Carlos Rodríguez',
+    contactoEmail: 'carlos@meditec.com',
+    tipoEmpresa: 'Distribuidor de insumos médicos',
+    fuente: 'LinkedIn',
+    responsableId: 'comercial-001',
+    responsableNombre: 'Juan García',
+    estado: 'Contactado',
+    potencial: 'Alto',
+    fechaAlta: '2024-01-15',
+    ultimaGestion: '2024-04-10',
+  },
+  {
+    id: 'pot-002',
+    nombreEmpresa: 'Ortho Solutions',
+    provincia: 'Santa Fe',
+    ciudad: 'Rosario',
+    contactoNombre: 'María López',
+    contactoEmail: 'maria@ortho.com',
+    tipoEmpresa: 'Ortopedia quirúrgica',
+    fuente: 'Búsqueda web',
+    responsableId: 'comercial-002',
+    responsableNombre: 'Silvia Martínez',
+    estado: 'En análisis',
+    potencial: 'Medio',
+    fechaAlta: '2024-02-20',
+  },
+];
